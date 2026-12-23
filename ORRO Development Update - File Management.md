@@ -4,7 +4,7 @@
 
 **23 December 2026**
 
-ORRO Hub is a social platform for art and culture, launching 1 January 2027. This update covers File Management, the place where creators will keep and organise the images, audio and documents behind their work.
+ORRO Hub is a social platform for art and culture, launching early 2027. This update covers File Management, the place where creators will keep and organise the images, audio and documents behind their work.
 
 ## What creators will be able to do
 
