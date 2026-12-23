@@ -62,7 +62,3 @@
 | Writing, LLMs & Code | Anthropic                 | Claude Code                                         | https://vercel.com/i/cursor-vs-claude-code                           | Free tier; Pro \$20/mo, Max 5x \$100/mo, Max 20x \$200/mo (or direct API billing)                                        |
 | Writing, LLMs & Code | StackBlitz                | Bolt.new                                            | https://www.vibecodingacademy.ai/blog/vibe-coding-platforms-compared | Free (daily token limit); Basic \$10/mo (10M tokens), Pro \$20/mo (50M tokens)                                           |
 | Writing, LLMs & Code | Vercel                    | Vercel v0                                           | https://www.vibecodingacademy.ai/blog/vibe-coding-platforms-compared | Free (200 credits/mo); Premium \$20/mo (5,000 credits/mo), Team \$30/user/mo                                             |
-
----
-
-Planned roadmap roll out for April 1st, 2027 beta test launch phase.
