@@ -42,9 +42,9 @@ Note for #25: Remove token transfers for beta testing
 | 2   | ORRO Project Director’s System Hardening Recomendations      | Complete |
 | 3   | ORRO Project Director’s Implementation Specification & Guide | Complete |
 | 4   | ORRO Lead Developer — Implementation Report                  | Complete |
-| 5   | ORRO Security & Reliability Tests V1.3                       | 72%      |
-| 6   | ORRO Content Delivery System ― Implementation Plan V1.1      | 29%      |
-| 7   | ORRO File Management Console V1.3.1                          | 48%      |
+| 5   | ORRO Security & Reliability Tests V1.3                       | 84%      |
+| 6   | ORRO Content Delivery System ― Implementation Plan V1.1      | Complete |
+| 7   | ORRO File Management Console V1.3.1                          | Complete |
 
 ## Roadmap 2.0
 
