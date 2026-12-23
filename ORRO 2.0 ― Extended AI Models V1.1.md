@@ -1,4 +1,4 @@
-# ORRO 2.0 ― Extended AI Models v1.1
+# ORRO 2.0 ― Extended AI Models V1.1
 
 ## Video Generation
 
