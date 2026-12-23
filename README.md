@@ -34,7 +34,7 @@
 
 Note for #25: Remove token transfers for beta testing
 
-## Update December 23rd, 2026
+## Update December 24th, 2026
 
 | #   | Technical Report                                             | Progress |
 | --- | ------------------------------------------------------------ | -------- |
